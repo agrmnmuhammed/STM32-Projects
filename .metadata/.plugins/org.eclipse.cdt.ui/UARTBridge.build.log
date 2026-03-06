@@ -1,0 +1,10 @@
+15:34:38 **** Incremental Build of configuration Debug for project UARTBridge ****
+make -j16 all 
+arm-none-eabi-size  UARTBridge.elf 
+   text	   data	    bss	    dec	    hex	filename
+  38380	    252	   9100	  47732	   ba74	UARTBridge.elf
+Finished building: default.size.stdout
+ 
+
+15:34:38 Build Finished. 0 errors, 0 warnings. (took 295ms)
+

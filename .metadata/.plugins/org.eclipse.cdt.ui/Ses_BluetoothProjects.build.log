@@ -1,0 +1,10 @@
+11:51:07 **** Build of configuration Debug for project Ses_BluetoothProjects ****
+make -j16 all 
+arm-none-eabi-size  Ses_BluetoothProjects.elf 
+   text	   data	    bss	    dec	    hex	filename
+  39096	    124	   4332	  43552	   aa20	Ses_BluetoothProjects.elf
+Finished building: default.size.stdout
+ 
+
+11:51:07 Build Finished. 0 errors, 0 warnings. (took 371ms)
+

@@ -1,0 +1,10 @@
+12:23:56 **** Incremental Build of configuration Debug for project UsbUartBridge ****
+make -j16 all 
+arm-none-eabi-size  UsbUartBridge.elf 
+   text	   data	    bss	    dec	    hex	filename
+  40720	    124	   4204	  45048	   aff8	UsbUartBridge.elf
+Finished building: default.size.stdout
+ 
+
+12:23:56 Build Finished. 0 errors, 0 warnings. (took 301ms)
+

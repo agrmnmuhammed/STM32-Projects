@@ -1,0 +1,15 @@
+../Core/Src/main.c:99:6:HAL_UART_RxCpltCallback	6
+../Core/Src/main.c:125:5:main	3
+../Core/Src/main.c:197:6:SystemClock_Config	3
+../Core/Src/main.c:243:13:MX_ADC1_Init	4
+../Core/Src/main.c:312:13:MX_I2C1_Init	2
+../Core/Src/main.c:346:13:MX_I2S3_Init	2
+../Core/Src/main.c:380:13:MX_SPI1_Init	2
+../Core/Src/main.c:418:13:MX_TIM3_Init	3
+../Core/Src/main.c:467:13:MX_USART2_UART_Init	2
+../Core/Src/main.c:500:13:MX_GPIO_Init	1
+../Core/Src/main.c:594:6:Read_Gas_Sensor	1
+../Core/Src/main.c:603:6:Read_Encoder	2
+../Core/Src/main.c:617:6:Control_Relay	2
+../Core/Src/main.c:630:6:Send_Data_Via_Bluetooth	1
+../Core/Src/main.c:643:6:Error_Handler	1

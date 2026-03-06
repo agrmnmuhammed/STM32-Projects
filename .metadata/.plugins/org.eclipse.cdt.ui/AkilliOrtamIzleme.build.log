@@ -1,0 +1,10 @@
+13:37:56 **** Incremental Build of configuration Debug for project AkilliOrtamIzleme ****
+make -j16 all 
+arm-none-eabi-size  AkilliOrtamIzleme.elf 
+   text	   data	    bss	    dec	    hex	filename
+  26308	     16	   3032	  29356	   72ac	AkilliOrtamIzleme.elf
+Finished building: default.size.stdout
+ 
+
+13:37:57 Build Finished. 0 errors, 0 warnings. (took 351ms)
+

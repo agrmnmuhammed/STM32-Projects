@@ -1,0 +1,10 @@
+13:54:22 **** Incremental Build of configuration Debug for project RouteryEncoderLed ****
+make -j16 all 
+arm-none-eabi-size  RouteryEncoderLed.elf 
+   text	   data	    bss	    dec	    hex	filename
+  37348	    124	   4196	  41668	   a2c4	RouteryEncoderLed.elf
+Finished building: default.size.stdout
+ 
+
+13:54:23 Build Finished. 0 errors, 0 warnings. (took 290ms)
+
